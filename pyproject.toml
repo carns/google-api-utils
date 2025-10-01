@@ -1,0 +1,26 @@
+# google-api-utils/pyproject.toml
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "google-api-utils"
+version = "0.1.0"
+authors = [
+  { name="Phil Carns", email="carns@mcs.anl.gov" },
+]
+description = "Helper utilities for setting up Google API access"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: BSD License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/carns/google-api-utils"
+"Bug Tracker" = "https://github.com/carns/google-api-utils/issues"
+
